@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Nusantara - Keindahan Alam Indonesia</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <h1 class="logo">Explore<span>Nusantara</span></h1>
+            <ul class="nav-links">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#destinasi">Destinasi</a></li>
+                <li><a href="#galeri">Galeri</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content container">
+            <h2>Jelajahi Surga Tersembunyi di Indonesia</h2>
+            <p>Temukan keindahan alam menakjubkan dari Sabang sampai Merauke. Petualangan tak terlupakan menantimu.</p>
+            <a href="#destinasi" class="btn">Mulai Penjelajahan</a>
+        </div>
+    </header>
+
+    <section id="destinasi" class="destinations container">
+        <h2 class="section-title">Destinasi Populer</h2>
+        <div class="card-grid">
+            
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1589308078059-be1415eab4c3?q=80&w=500&auto=format&fit=crop" alt="Raja Ampat">
+                <div class="card-info">
+                    <h3>Raja Ampat</h3>
+                    <p>Papua Barat - Jantung segitiga karang dunia.</p>
+                    <button class="btn-small detail-btn" data-target="Raja Ampat">Lihat Detail</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1610996191062-8e3f9478f24b?q=80&w=500&auto=format&fit=crop" alt="Gunung Bromo">
+                <div class="card-info">
+                    <h3>Gunung Bromo</h3>
+                    <p>Jawa Timur - Keindahan matahari terbit yang ikonik.</p>
+                    <button class="btn-small detail-btn" data-target="Gunung Bromo">Lihat Detail</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1601332454157-897b0a70f5e1?q=80&w=500&auto=format&fit=crop" alt="Labuan Bajo">
+                <div class="card-info">
+                    <h3>Labuan Bajo</h3>
+                    <p>NTT - Rumah bagi Komodo dan Pantai Merah.</p>
+                    <button class="btn-small detail-btn" data-target="Labuan Bajo">Lihat Detail</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="kontak" class="contact container">
+        <h2 class="section-title">Hubungi Kami</h2>
+        <div class="contact-wrapper">
+            <form id="contact-form">
+                <input type="text" placeholder="Nama Lengkap" required>
+                <input type="email" placeholder="Email Anda" required>
+                <textarea placeholder="Pesan Anda..." rows="5" required></textarea>
+                <button type="submit" class="btn">Kirim Pesan</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2023 ExploreNusantara. Semua Hak Dilindungi.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
